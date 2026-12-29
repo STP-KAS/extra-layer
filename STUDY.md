@@ -105,7 +105,7 @@ The targets, and the exit:
 2. Build a two-key output. Submit a spend signed by one key. Exit when the node rejects it. Submit a spend signed by both. Exit when it is accepted and seen in the virtual chain. Record mass, fee, and confirmation time.
 3. Do not describe either result as PQAI unless the signature algorithm was the hash-based one and the server version is written down.
 
-This commit does not contain those results. [AUDIT.md](AUDIT.md) is the gate in front of them.
+The first drill is [the 29 December log](docs/tn14-2026-12-29.md). One desktop node, Schnorr, `2.3.0-tn14.1`. A spend signed only with key A was rejected (`false stack entry`). A spend signed with both keys was accepted and seen in the virtual chain, mass 2,759, fee 275,900 sompi, 413 ms. One seal was fetched back intact, mass 1,705, fee 170,500 sompi, 409 ms. Two earlier one-key rejects were a bad stand-in signature and are not the result. This is not a rate, not a second node, and not PQAI. [AUDIT.md](AUDIT.md) records the gate those numbers passed.
 
 ## 8. Pushback
 

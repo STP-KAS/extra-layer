@@ -8,6 +8,6 @@ This study asks whether Kaspa can sit as one more security layer while AI makes 
 
 The voice note is [the draft in tn-master](https://github.com/STP-KAS/tn-master/blob/main/docs/drafts/07-extra-security-layer-beside-the-locks.md). The long reading is [STUDY.md](STUDY.md). The check on that reading is [AUDIT.md](AUDIT.md). The desk note is [DESK.md](DESK.md).
 
-Certainty on the idea is **C** until a Testnet 14 log says otherwise. A log that does not exist yet is not a result.
+Certainty on the idea is **C**. The one drill that has been run is [docs/tn14-2026-12-29.md](docs/tn14-2026-12-29.md): one desktop node, Schnorr, not a scale result and not PQAI.
 
 No company studied here uses or endorses Kaspa. vProgs are a separate unreleased concept. Kaspa Dollar is someone else's draft and is not a control in this study.

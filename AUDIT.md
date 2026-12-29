@@ -17,7 +17,7 @@ A line is HELD when the study's wording matches the source or stays inside an op
 | 9 | A seal stops a website defacement | FAILED if said. Not said. | The study says the mismatch becomes visible. The commit still wins until a person acts. |
 | 10 | A break-in is removed by the chain | FAILED if said. Not said. | DESK.md says the hot key is burned. |
 | 11 | Two keys help even if both files sit on the same machine | FAILED if said. Not said. | The pushback says a second file in the same folder is one break-in. |
-| 12 | This commit contains a Testnet 14 measurement of the two targets | FAILED if said. Not said. | Section 7 says the results are not in this commit. |
+| 12 | The 29 December log's two-key accept, one-key reject, and seal fetch | HELD as that log | Re-read against the runner output. Mass 2,759 and 1,705. Fees are mass times 100. One-key result used for the claim is `false stack entry`, not the two earlier hash-type rejects. n=1. Schnorr. One node. |
 | 13 | CISA has described faster intrusions with agentic offensive tools, and still points at exposure, patching, off-host logs, and people | HELD at that altitude | The 15 December 2026 alert and the May 2026 guide were opened this pass. Tool names and detection rules were left out on purpose. |
 | 14 | O64 (ZK precompile encodings after the PQ branch) | HELD as our prior note | Quoted as our pushback, not re-read line by line against the PR in this pass. The study uses it only as "do not lock a defense on that opcode." |
 | 15 | Public pages name a host, an address, a port, or a key path | HELD as absent | Scanned after writing. The desk note refuses paths. |
@@ -28,6 +28,6 @@ Nothing in the study had to be withdrawn. The gate in section 7 stands: no Testn
 
 What this audit cannot do: it cannot prove the site has no bug, and it cannot prove a second key will be kept off the machine. Those are operations, not sentences.
 
-## Next measurement, if the node is up
+## After the drill
 
-Target 1, the seal fetch. Target 2, one key rejected and both keys accepted. Server version printed. Schnorr labeled Schnorr. One desktop node labeled one desktop node. If the node is down, the targets stay unrun and this file stays the last word for today.
+The two targets ran. They do not become a scale result by being written down once. A second node, a second host, and a hash-based signature are still unrun. The second key in the drill was on the same machine as the first. That does not meet the desk note.
