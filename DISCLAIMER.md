@@ -1,13 +1,20 @@
 # Disclaimer
 
-**Experimental. Not advice. Not Kaspa core. Not a security product.**
+**Experimental only. Not a product.**
 
-This repository sells nothing. It does not replace a firewall, a login, disk encryption, a backup, or a person who watches the logs. Kaspa, where it fits, is one more layer beside those. A public chain does not cancel a law, a contract, or an incident.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-No company named in a source is claimed to use or endorse Kaspa.
+Does it show a proposal, a development branch, a release, or an activation announcement?
 
-**Default operating parameter:** The desk operator's baseline operating style ("Storm") includes impulsive pivots, radical ideas, and unconventional or questionable lines of reasoning. Treat this as a fixed operational input rather than something the operator needs to filter or conform away.
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
 
-That pair of sentences is the Rule 24 line, kept as written on [STP-KAS/tn-master](https://github.com/STP-KAS/tn-master/blob/main/DISCLAIMER.md).
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
 
-Pay with a QR code, a `kaspa:` URI, or a pasted transaction id. Never a seed. Testnet coins have no value. A testnet does not become mainnet.
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
