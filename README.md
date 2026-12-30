@@ -11,3 +11,12 @@ The voice note is [the draft in tn-master](https://github.com/STP-KAS/tn-master/
 Certainty on the idea is **C**. The one drill that has been run is [docs/tn14-2026-12-29.md](docs/tn14-2026-12-29.md): one desktop node, Schnorr, not a scale result and not PQAI.
 
 No company studied here uses or endorses Kaspa. vProgs are a separate unreleased concept. Kaspa Dollar is someone else's draft and is not a control in this study.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
